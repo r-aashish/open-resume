@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "caffeinate-thread"
+version = "0.1.0"
+description = "Keep your Mac awake while an AI agent is working, sleep normally when it's done"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[project.scripts]
+caffeinate-thread = "caffeinate_thread.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["caffeinate_thread"]
